@@ -15,3 +15,14 @@ Option to filter buyback money and zero-value items
 Ability to blacklist Items and manage the blacklist
 Better Options Panel
 For all other upcoming features and issues -- please visit the projects issue tracker: https://github.com/chronosis/FSLootTracker/issues
+
+
+CRB_MegamapSprites:sprMap_WorldMap
+BK3:UI_BK3_Holo_Framing_3_Blocker
+CRB_Anim_WaveRunner:CRB_Anim_WaveRunnerStretch
+
+PlayerPathContent_TEMP:spr_TEMP_TradeskillTalents3
+PlayerPathContent_TEMP:spr_TEMP_TradeskillTalents1
+PlayerPathContent_TEMP:spr_TEMP_TradeskillTalents2
+
+CRB_DEMO_WrapperSprites:sprDemo_CharPAurinExplorer
